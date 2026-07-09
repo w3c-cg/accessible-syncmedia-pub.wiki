@@ -11,9 +11,4 @@
 
 ### Participants
 
-#### Present
-
-#### Regrets
-
-
 ### Summary
