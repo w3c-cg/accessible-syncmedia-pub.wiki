@@ -1,5 +1,6 @@
 The agenda and minutes from each meeting are available.
 
+* [[1 December 2026 | Meeting20261201]]
 * [[17 November 2026 | Meeting20261117]]
 * [[3 November 2026 | Meeting20261103]]
 * [[20 October 2026 | Meeting20261020]]
